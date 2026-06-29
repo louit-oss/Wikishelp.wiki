@@ -1,5 +1,5 @@
 ---
-### 🧭 Navigation Rapide
+### Navigation Rapide
 [🏠 Accueil](Home) | [🪟 Windows](Windows) | [🐧 Linux](Linux) | [🍏 macOS](macOS)
 
 ---
