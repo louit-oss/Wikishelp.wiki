@@ -22,3 +22,6 @@ L'exécution de cette commande nécessite des privilèges d'administrateur car e
    chkdsk c: /f /r
 
 <img width="641" height="396" alt="images" src="https://github.com/user-attachments/assets/cec8a26a-94f7-4496-876b-a0e98133887d" />
+
+[!IMPORTANT]
+Planification au redémarrage : Le disque ``C:`` étant utilisé par Windows en temps réel, l'invite de commandes affichera un message indiquant que le volume est verrouillé. Elle demandera s'il faut planifier la vérification au prochain redémarrage. Taper ``O`` (pour Oui) puis appuyer sur Entrée. Redémarrer ensuite l'ordinateur. L'analyse peut durer de plusieurs minutes à quelques heures selon la taille et l'état du disque.
