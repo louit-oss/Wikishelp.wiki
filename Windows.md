@@ -11,6 +11,7 @@ Bienvenue dans la section dédiée à Windows. Tu trouveras ici toutes les fiche
 * [[Débloquer un écran Windows figé]]
 * [[Résoudre les problèmes de connexion (Flush DNS)]]
 * [[Vérifier et réparer les erreurs de disque (Chkdsk)]]
+* [[Réparer l'image système et les fichiers corrompus (DISM et SFC)]]
 
 ## ⚙️ Optimisation et Système
 * [[Activer le God Mode sur Windows]] — *Pour centraliser plus de 200 paramètres cachés dans un seul dossier.*
