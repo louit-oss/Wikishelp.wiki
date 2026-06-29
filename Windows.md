@@ -19,5 +19,6 @@ Bienvenue dans la section dédiée à Windows. Tu trouveras ici toutes les fiche
 ## 👨‍💻 Logiciels 
 * [[VLC Media Player]]
 * [[7-Zip]]
+* [[CrystalDiskInfo]]
 ---
 [🏠 Retour à l'accueil du Wiki](Home)
