@@ -7,7 +7,7 @@
 Bienvenue dans la section dédiée à Windows. Tu trouveras ici toutes les fiches pratiques pour dépanner le système, optimiser l'ordinateur ou débloquer des situations complexes.
 
 ## 🛠️ Dépannage et Réparation
-* [[Réinitialiser le Microsoft Store]] — *Pour résoudre les bugs de téléchargements et mises à jour bloquées.*
+* [[Résoudre les bugs de téléchargement du Microsoft Store (wsreset)]] — *Pour résoudre les bugs de téléchargements et mises à jour bloquées.*
 * [[Débloquer un écran Windows figé]] — *Le raccourci clavier magique pour relancer le pilote graphique.*
 * [[Résoudre les problèmes de connexion (Flush DNS)]] — *Pour réparer internet quand certains sites refusent de charger.*
 
