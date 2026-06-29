@@ -20,5 +20,6 @@ Bienvenue dans la section dédiée à Windows. Tu trouveras ici toutes les fiche
 * [[VLC Media Player]]
 * [[7-Zip]]
 * [[CrystalDiskInfo]]
+* [[Revo Uninstaller]]
 ---
 [🏠 Retour à l'accueil du Wiki](Home)
