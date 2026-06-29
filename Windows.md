@@ -17,6 +17,6 @@ Bienvenue dans la section dédiée à Windows. Tu trouveras ici toutes les fiche
 * [[Activer le God Mode sur Windows]] — *Pour centraliser plus de 200 paramètres cachés dans un seul dossier.*
 
 ## 👨‍💻 Logiciels 
-
+* [[VLC Media Player]]
 ---
 [🏠 Retour à l'accueil du Wiki](Home)
