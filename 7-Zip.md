@@ -1,0 +1,25 @@
+<html><body>
+
+<img width="180" height="100" alt="images" src="https://github.com/user-attachments/assets/efa05db7-b5d6-415d-a14a-dbab70067d30" />
+
+<!--StartFragment--><html><head></head><body><h1></h1><h2>Pourquoi utiliser 7-Zip ?</h2><p><strong>7-Zip</strong> est un logiciel de compression et de décompression de fichiers gratuit et open source.</p><h3>✅ Ses avantages</h3><ul><li><p><strong>100 % gratuit</strong> (aucune licence à acheter).</p></li><li><p><strong>Open Source</strong> : le code est libre et régulièrement mis à jour.</p></li><li><p><strong>Plus léger que WinRAR</strong> : faible consommation de ressources.</p></li><li><p><strong>Aucune publicité</strong> ni fenêtre rappelant d'acheter une licence.</p></li><li><p>Compatible avec de nombreux formats :</p><ul><li><p><code>.zip</code></p></li><li><p><code>.rar</code></p></li><li><p><code>.7z</code></p></li><li><p><code>.tar</code></p></li><li><p><code>.iso</code></p></li><li><p><code>.gz</code></p></li><li><p>et bien d'autres.</p></li></ul></li><li><p>Très bon taux de compression, notamment avec le format <strong>7z</strong>.</p></li></ul><hr><h1>📥 Installer 7-Zip</h1><ol><li><p>Télécharger la dernière version sur le site officiel.</p></li><li><p>Lancer l'installation.</p></li><li><p>Une fois installé, un clic droit sur un fichier affichera les options <strong>7-Zip</strong>.</p></li></ol><hr><h1>📂 Extraire un fichier (.zip, .rar, .7z...)</h1><h2>Méthode 1 : Extraire ici</h2><ol><li><p>Faites un clic droit sur le fichier.</p></li><li><p>Sélectionnez <strong>7-Zip</strong>.</p></li><li><p>Cliquez sur :</p></li></ol><pre><code class="language-text">Extraire ici
+</code></pre><p>Tous les fichiers seront extraits dans le dossier actuel.</p><hr><h2>Méthode 2 : Extraire vers un dossier</h2><ol><li><p>Clic droit sur l'archive.</p></li><li><p><strong>7-Zip</strong></p></li><li><p>Choisir :</p></li></ol><pre><code class="language-text">Extraire vers "NomDuDossier\"
+</code></pre><p>Cette méthode crée automatiquement un dossier contenant tous les fichiers.</p><hr><h1>📁 Compresser un dossier</h1><ol><li><p>Sélectionnez le dossier.</p></li><li><p>Clic droit.</p></li><li><p><strong>7-Zip</strong></p></li><li><p>Cliquez sur :</p></li></ol><pre><code class="language-text">Ajouter à l'archive...
+</code></pre><p>Une nouvelle fenêtre apparaît avec plusieurs paramètres.</p><hr><h1>🔒 Protéger une archive avec un mot de passe</h1><p>Dans la fenêtre <strong>Ajouter à l'archive</strong> :</p><h2>Choisir le format</h2><p>Il est recommandé de sélectionner :</p><pre><code class="language-text">Format de l'archive : 7z
+</code></pre><p>ou</p><pre><code class="language-text">Format de l'archive : ZIP
+</code></pre><hr><h2>Définir un mot de passe</h2><p>Dans la section <strong>Chiffrement</strong> :</p><pre><code class="language-text">Entrer le mot de passe
+</code></pre><p>Puis confirmez-le.</p><hr><h2>Chiffrer également les noms des fichiers</h2><p>Cochez :</p><pre><code class="language-text">✔ Chiffrer les noms de fichiers
+</code></pre><p>Ainsi, personne ne pourra voir le contenu de l'archive sans connaître le mot de passe.</p><hr><h2>Choisir l'algorithme</h2><p>Laissez :</p><pre><code class="language-text">AES-256
+</code></pre><p>C'est l'un des algorithmes de chiffrement les plus robustes disponibles dans 7-Zip.</p><hr><h1>🔐 Exemple de mot de passe sécurisé</h1><p>Exemple :</p><pre><code class="language-text">T7$gM!92@Lq#Px8v
+</code></pre><p>Conseils :</p><ul><li><p>Minimum <strong>16 caractères</strong>.</p></li><li><p>Mélanger :</p><ul><li><p>lettres majuscules</p></li><li><p>lettres minuscules</p></li><li><p>chiffres</p></li><li><p>caractères spéciaux</p></li></ul></li><li><p>Éviter les mots du dictionnaire, les dates de naissance ou les informations personnelles.</p></li></ul><hr><h1>🚀 Comment fonctionne le chiffrement ?</h1><p>Lorsque vous protégez une archive avec un mot de passe :</p><ol><li><p>Les fichiers sont d'abord compressés.</p></li><li><p>Ils sont ensuite chiffrés avec <strong>AES-256</strong>.</p></li><li><p>Sans le mot de passe, les données sont illisibles.</p></li><li><p>Si l'option <strong>Chiffrer les noms de fichiers</strong> est activée, même la liste des fichiers reste cachée.</p></li></ol><hr><h1>💡 Conseils</h1><ul><li><p>Utilisez le format <strong>7z</strong> pour obtenir la meilleure compression.</p></li><li><p>Activez toujours <strong>AES-256</strong>.</p></li><li><p>Cochez <strong>Chiffrer les noms de fichiers</strong> pour une confidentialité maximale.</p></li><li><p>Conservez votre mot de passe dans un gestionnaire de mots de passe : si vous le perdez, il est impossible de récupérer les données.</p></li></ul><hr><h1>✅ En résumé</h1>
+Fonction | Recommandation
+-- | --
+Format | 7z
+Chiffrement | AES-256
+Mot de passe | 16 caractères minimum
+Cacher les noms de fichiers | ✔ Oui
+Logiciel | Gratuit et Open Source
+
+<hr><blockquote><p><strong>7-Zip</strong> est une excellente alternative à WinRAR : plus léger, entièrement gratuit, performant et doté d'un chiffrement AES-256 permettant de protéger efficacement vos archives.</p></blockquote></body></html><!--EndFragment-->
+</body>
+</html>
