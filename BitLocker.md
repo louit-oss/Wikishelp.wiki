@@ -27,6 +27,8 @@ C'est l'utilisation la plus courante et la plus simple pour sécuriser ses fichi
 1. Brancher la clé USB ou le disque externe sur le PC.
 2. Ouvrir l'**Explorateur de fichiers** (`Touche Windows + E`) et aller dans "Ce PC".
 3. Faire un clic droit sur le lecteur à sécuriser et sélectionner **Activer BitLocker**.
+<img width="619" height="363" alt="Capture d&#39;écran 2026-06-30 100847" src="https://github.com/user-attachments/assets/8e6725f0-555d-45cc-86bb-2649d508fe0b" />
+
 4. Cocher la case **Utiliser un mot de passe pour déverrouiller le lecteur**.
 5. Saisir un mot de passe fort (mélangeant majuscules, minuscules, chiffres et symboles) et cliquer sur **Suivant**.
 6. Choisir le mode de sauvegarde de votre clé de récupération (l'option *Enregistrer sur votre compte Microsoft* ou *Imprimer la clé de récupération* est recommandée) puis cliquer sur **Suivant**.
