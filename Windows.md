@@ -22,5 +22,6 @@ Bienvenue dans la section dédiée à Windows. Tu trouveras ici toutes les fiche
 * [[CrystalDiskInfo]]
 * [[Revo Uninstaller]]
 * [[Notepad++]]
+* [[BitLocker]]
 ---
 [🏠 Retour à l'accueil du Wiki](Home)
