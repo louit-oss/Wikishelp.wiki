@@ -21,5 +21,6 @@ Bienvenue dans la section dédiée à Windows. Tu trouveras ici toutes les fiche
 * [[7-Zip]]
 * [[CrystalDiskInfo]]
 * [[Revo Uninstaller]]
+* [[Notepad++]]
 ---
 [🏠 Retour à l'accueil du Wiki](Home)
